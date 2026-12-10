@@ -305,6 +305,15 @@ Questions and bug reports are welcome in [Discord](https://discord.gg/HuJbSbZctZ
 
 If you are changing code, read [CONTRIBUTING.md](CONTRIBUTING.md) for how changes are reviewed, and [AGENTS.md](AGENTS.md) before touching code. AGENTS.md is the detailed map of the crates, build and debug workflows, signing and privacy rules, and code style. For Phoenix internals, start with the generated schema in [`docs/phoenix-356207.md`](docs/phoenix-356207.md) before decompiling anything again.
 
+## Donations
+
+If you find this project useful, you can support its development:
+
+- **Solana:** `CyAcEFouumgnAqm4Z24frQVgwuRDapLK3FnMtVPRLYKN`
+- **Ethereum:** `0x064532f115223298bd34551cea3b5563c101a115`
+- **Bitcoin (SegWit):** `bc1ql8k70eavvyllcxafxq6jvsgf47zepzl7d3qegu`
+- **Bitcoin (Taproot):** `bc1pdqzfvxfwwrsn63c96dqzcxsekmufe52hrwgskwxmm64uep7mphuqmafdel`
+
 ## Contributors
 
 <a href="https://github.com/sunbird-tools/sunbird/graphs/contributors">
